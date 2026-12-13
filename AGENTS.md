@@ -40,8 +40,8 @@ interface used for flashing and configuration.
 
 | Pad | Net | ESP32-C3 | Function |
 |---|---|---|---|
-| RX (TP1) | U0RXD | GPIO20 | CRSF serial input |
-| TX (TP2) | U0TXD | GPIO21 | CRSF telemetry output |
+| RX (TP1) | U0RXD | GPIO20 | CRSF telemetry from the controller |
+| TX (TP2) | U0TXD | GPIO21 | CRSF channel data to the controller |
 | 5V (TP3) | +5V | - | Supply input |
 | GND (TP4) | GND | - | Ground |
 | BOOT (TP5) | BOOT | GPIO9 | UART download mode when held low at power-up |
@@ -57,16 +57,21 @@ on-board Wi-Fi antenna in the product installation.
 
 ## Firmware
 
-ExpressLRS target `Unified_ESP32C3_2400_RX`, platform `esp32-c3`, minimum
-version 3.5.0. Upload methods are UART, Wi-Fi and Betaflight passthrough. The
-authoritative GPIO and power values are in
-`firmware/OpenRX Lite-UFL 2400.json`.
+The [local target entries](firmware/targets_entries.json) specify
+`Unified_ESP32C3_2400_RX` on `esp32-c3` with `min_version` 3.5.0.
+Check the [upstream device list](https://github.com/ExpressLRS/Targets/blob/master/targets.json)
+for Configurator support.
 
-EU build (target key `lite_ufl_eu`): `firmware/OpenRX Lite-UFL 2400 EU.json`,
-the same pins with one power level, SX1281 chip setting 5 dBm (no PA; at most
-5 dBm at the U.FL connector after the filter). Built with
-`Regulatory_Domain_EU_CE_2400`. The conducted level is to be confirmed by
-measurement.
+- [Standard layout](firmware/OpenRX%20Lite-UFL%202400.json) (`opendrone.rx_2400.lite_ufl`) sets the SX1281 to 13 dBm.
+- [EU layout](firmware/OpenRX%20Lite-UFL%202400%20EU.json) (`opendrone.rx_2400.lite_ufl_eu`) sets the SX1281 to 5 dBm.
+
+The [ceramic-antenna Lite](https://github.com/OpenDrone-hw/OpenRX-Lite) uses
+`opendrone.rx_2400.lite`. Both standard layouts share the same pins. ExpressLRS
+[writes the product and Lua names](https://github.com/ExpressLRS/ExpressLRS/blob/4.1.0/src/python/UnifiedConfiguration.py#L38-L46)
+from the selected target into the image.
+
+Verify `Regulatory_Domain_EU_CE_2400` separately in the EU firmware build.
+Conducted power at J1 requires measurement after the RF filter.
 
 ## Repo
 
@@ -79,7 +84,6 @@ measurement.
 | Local library | `hardware/lib.pretty/` and `hardware/lib.3dshapes/`, nickname `OpenRX-Shared` retained by the design; `shared/libs/OpenRX-Shared.3dshapes` is a compatibility link for embedded legacy model paths |
 | Shared library | `hardware/KiCad-Library/`, submodule of [OpenDrone-hw/KiCad-Library](https://github.com/OpenDrone-hw/KiCad-Library), nickname `OpenDrone`; exact component datasheets resolve through the project text variable `OPENDRONE_LIB` |
 | Design rules | `hardware/OpenRX-Lite-UFL.kicad_dru` |
-| Firmware target | `firmware/OpenRX Lite-UFL 2400.json`, `firmware/OpenRX Lite-UFL 2400 EU.json` and `firmware/targets_entries.json` |
 
 ## Parts and datasheets
 
@@ -113,7 +117,10 @@ The [Board rules](#board-rules) at the end of this file apply, a CI-checked copy
 
 | Rev | Date | Change |
 |---|---|---|
-| rev2 | 2026-08-14 | Fab set re-exported and verified; U.FL LCSC field corrected. |
+| rev2.3 | 2026-11-12 | Removed ground connections on U1 GPIO10 and OSC1 DNC. Assigned the castellated pad segments to their nets. |
+| rev2.2 | 2026-09-15 | Added LCSC fields for placed parts. The PCB title block reads `rev2`. |
+| rev2.1 | 2026-08-14 | Corrected the J1 LCSC field. Updated renders and schematic PDF. |
+| rev2 | 2026-08-12 | Updated routing. |
 | rev1 | 2026-03-23 | First released OpenRX Lite-UFL design. |
 
 ## By task
