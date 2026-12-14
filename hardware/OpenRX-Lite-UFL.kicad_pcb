@@ -477,7 +477,7 @@
 			(uuid "11589a8a-7bfe-402e-96e2-a6767fe06f5d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -647,7 +647,7 @@
 			(uuid "15fcf1f0-03f0-4f3c-a0da-ce7a255c3bc1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/L_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1077,7 +1077,7 @@
 			(uuid "a1699151-e225-460b-9adc-eeed01ad3486")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../shared/libs/OpenRX-Shared.3dshapes/FILTER-SMD_4P-L1.0-W0.5-H0.4-L.wrl"
+		(model "${OPENDRONE_LIB}/3dmodel/FILTER-SMD_4P-L1.0-W0.5-H0.4-L.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1245,7 +1245,7 @@
 			(uuid "9a0590a4-303a-4ffd-a620-7b510791369a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1413,7 +1413,7 @@
 			(uuid "bfc2e343-4199-4829-b315-b3457d7ca13b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1702,7 +1702,7 @@
 			(uuid "ba17fb24-0dd3-4190-ab1f-3af35283d1cc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/L_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1881,7 +1881,7 @@
 			(uuid "37260b1f-3d30-499e-a64d-11cf2e81ef38")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../shared/libs/OpenRX-Shared.3dshapes/LED-SMD_4P-L1.0-W1.0-TL_XL-1010RGBC-WS2812B.wrl"
+		(model "${OPENDRONE_LIB}/3dmodel/LED-SMD_4P-L1.0-W1.0-TL_XL-1010RGBC-WS2812B.wrl"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -2135,7 +2135,7 @@
 			(uuid "7d47329c-7a4f-4b00-80d8-95a174b11c7c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2303,7 +2303,7 @@
 			(uuid "0a677832-bb9c-4485-b820-b7ea0b6912d8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/R_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2477,7 +2477,7 @@
 			(uuid "7ce3208d-2962-466d-aeae-65f7066264bf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2777,7 +2777,7 @@
 			(uuid "103ab7cb-06d4-4700-8570-a2fbfd433a54")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3218,7 +3218,7 @@
 			(uuid "bb47f0f8-b6b6-47df-8a44-9f7399224846")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.step"
+		(model "${OPENDRONE_LIB}/3dmodel/QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3386,7 +3386,7 @@
 			(uuid "fd447d24-2bda-43de-bada-f5320e320c17")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3554,7 +3554,7 @@
 			(uuid "7466fe36-5907-4529-bdff-98943c1b27ee")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3715,7 +3715,7 @@
 			(uuid "f30db37b-ea4a-49b4-90dd-c599a0cf46c4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3915,7 +3915,7 @@
 			(uuid "bf1b132a-dc40-459a-836d-ae7539217713")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_WE_IQXC-26-4Pin_1.6x1.2mm.step"
+		(model "${OPENDRONE_LIB}/3dmodel/Crystal_SMD_WE_IQXC-26-4Pin_1.6x1.2mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4083,7 +4083,7 @@
 			(uuid "c215c848-0b26-4c2a-add4-06ea0515f8d6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4251,7 +4251,7 @@
 			(uuid "419cefee-ddb5-4372-ac1f-9607d8ca4766")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4652,7 +4652,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/U.FL_Hirose_U.FL-R-SMT-1_Vertical.step"
+		(model "${OPENDRONE_LIB}/3dmodel/U.FL_Hirose_U.FL-R-SMT-1_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4826,7 +4826,7 @@
 			(uuid "9fca5df4-23f9-49cd-bc16-f84af74ab8b8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5001,7 +5001,7 @@
 			(uuid "1eed32ce-2ce5-415f-aca0-4363a060c973")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5777,7 +5777,7 @@
 			(uuid "abfbc9b3-826c-4588-91dd-c299274a6a22")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm.step"
+		(model "${OPENDRONE_LIB}/3dmodel/QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5938,7 +5938,7 @@
 			(uuid "cab08d6c-fb0f-4809-8a18-c5852f226680")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6113,7 +6113,7 @@
 			(uuid "f1defe34-fc6c-4cdd-a92f-87bc73b4a53d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6436,7 +6436,7 @@
 			(uuid "f003830a-d882-4f2d-8349-acc94117ab1c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/OnSemi_XDFN4-1EP_1.0x1.0mm_EP0.52x0.52mm.step"
+		(model "${OPENDRONE_LIB}/3dmodel/OnSemi_XDFN4-1EP_1.0x1.0mm_EP0.52x0.52mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6611,7 +6611,7 @@
 			(uuid "38c131b2-c713-43c8-955d-5c969d6efa9e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6774,7 +6774,7 @@
 			(uuid "a6bd0565-73c2-4ee7-ae8f-a7d04d3dce37")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/L_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6965,7 +6965,7 @@
 			(uuid "c72e8388-6959-4d4a-bdf3-221b04741474")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0805_2012Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/L_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7140,7 +7140,7 @@
 			(uuid "350903f0-f72e-444e-8b3b-7e8b52924cc9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/R_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7324,6 +7324,7 @@
 			(size 1 1.75)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "/ESP32-C3 + SX1281 Core (UFL)/WIFI")
+			(pinfunction "ANT_1")
 			(pintype "unspecified")
 			(uuid "1125bc6d-4169-4459-9ae6-0a05b0b54b73")
 		)
@@ -7332,11 +7333,12 @@
 			(size 1 1.75)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(AE1-Pad2)")
+			(pinfunction "2_2")
 			(pintype "unspecified+no_connect")
 			(uuid "b92bd832-4dce-4f0b-af38-f285acd8e83e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/RF_Antenna.3dshapes/Johanson_2450AT18x100.step"
+		(model "${OPENDRONE_LIB}/3dmodel/Johanson_2450AT18x100.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7511,7 +7513,7 @@
 			(uuid "a064c72a-b046-44d6-b4be-889420917b3c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7686,7 +7688,7 @@
 			(uuid "a63133e9-9efb-4d41-ac64-4d26440156fd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7861,7 +7863,7 @@
 			(uuid "5cbbe7d9-f9b0-416c-8afb-a1515ed860c7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/R_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8036,7 +8038,7 @@
 			(uuid "cc957e12-3384-4b0d-8671-88231be74252")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/R_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8211,7 +8213,7 @@
 			(uuid "f9f0104e-66f8-4b6d-a636-f94d406f4236")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8386,7 +8388,7 @@
 			(uuid "6ed6174d-e4a5-4c38-8a69-2960309c2b70")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8573,7 +8575,7 @@
 			(uuid "834faa43-8057-4ce4-98bf-028cb7ac8ee0")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../shared/libs/OpenRX-Shared.3dshapes/OSC-SMD_4P-L2.0-W1.6-BL_TXC_7Z.wrl"
+		(model "${OPENDRONE_LIB}/3dmodel/OSC-SMD_4P-L2.0-W1.6-BL_TXC_7Z.wrl"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -8734,7 +8736,7 @@
 			(uuid "0c6447d9-3ef7-4b29-9a2a-c9c29f1cea55")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8909,7 +8911,7 @@
 			(uuid "0c13f6c5-7fb2-48ae-b036-17759c403cda")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9084,7 +9086,7 @@
 			(uuid "2724df99-62fc-4f44-89bb-a496c42f7ecc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9259,7 +9261,7 @@
 			(uuid "335d0965-448d-42ff-b414-aad78a40d085")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9434,7 +9436,7 @@
 			(uuid "4c0c3f1e-b1bf-4fc2-a177-cadaf7b5c93d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${OPENDRONE_LIB}/3dmodel/C_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13702,7 +13704,7 @@
 				(xy 103.0095 102.871238) (xy 103.0095 103.168762) (xy 103.020553 103.224329) (xy 103.062657 103.287343)
 				(xy 103.125671 103.329447) (xy 103.129084 103.330125) (xy 103.157084 103.348834) (xy 103.1645 103.37328)
 				(xy 103.1645 103.426719) (xy 103.151613 103.457832) (xy 103.129087 103.469873) (xy 103.125672 103.470552)
-				(xy 103.062658 103.512656) (xy 103.062656 103.512658) (xy 103.020553 103.57567) (xy 103.019173 103.582608)
+				(xy 103.062658 103.512656) (xy 103.062656 103.512658) (xy 103.020553 103.57567) (xy 103.018797 103.5845)
 				(xy 103.0095 103.631238) (xy 103.0095 103.928762) (xy 103.020553 103.984329) (xy 103.062657 104.047343)
 				(xy 103.086711 104.063415) (xy 103.105421 104.091416) (xy 103.098851 104.124445) (xy 103.086711 104.136585)
 				(xy 103.062658 104.152656) (xy 103.062656 104.152658) (xy 103.020553 104.21567) (xy 103.020551 104.215675)
@@ -13768,17 +13770,11 @@
 				(xy 100.893999 104.421778) (xy 100.905285 104.379652) (xy 100.911196 104.366608) (xy 100.939447 104.324329)
 				(xy 100.9505 104.268762) (xy 100.9505 104.031238) (xy 100.939447 103.975671) (xy 100.897343 103.912657)
 				(xy 100.834329 103.870553) (xy 100.778762 103.8595) (xy 100.481238 103.8595) (xy 100.439562 103.867789)
-				(xy 100.42567 103.870553) (xy 100.362658 103.912656) (xy 100.362656 103.912658) (xy 100.320553 103.97567)
-				(xy 100.320553 103.975671) (xy 100.3095 104.031238) (xy 100.3095 104.031241) (xy 100.3095 104.161022)
-				(xy 100.30664 104.175408) (xy 100.306748 104.175437) (xy 100.306309 104.177072) (xy 100.306155 104.177851)
-				(xy 100.306002 104.178219) (xy 100.306001 104.178221) (xy 100.306001 104.178222) (xy 100.287014 104.249084)
-				(xy 100.287001 104.249132) (xy 100.2665 104.275849) (xy 100.233112 104.280245) (xy 100.206395 104.259744)
-				(xy 100.2005 104.237744) (xy 100.2005 103.512255) (xy 100.204643 103.502252) (xy 100.205715 103.491476)
-				(xy 100.210848 103.487271) (xy 100.213387 103.481142) (xy 100.22339 103.476998) (xy 100.231768 103.470137)
-				(xy 100.23837 103.470793) (xy 100.2445 103.468255) (xy 100.254502 103.472398) (xy 100.265279 103.47347)
-				(xy 100.269283 103.47852) (xy 100.275613 103.481142) (xy 100.286618 103.499523) (xy 100.286812 103.500167)
-				(xy 100.306001 103.571778) (xy 100.311162 103.580717) (xy 100.312634 103.585585) (xy 100.312524 103.586687)
-				(xy 100.31367 103.589732) (xy 100.320551 103.624325) (xy 100.320553 103.624329) (xy 100.362657 103.687343)
+				(xy 100.42567 103.870553) (xy 100.421667 103.872212) (xy 100.420841 103.870218) (xy 100.416839 103.87101)
+				(xy 100.406169 103.876061) (xy 100.400885 103.874171) (xy 100.395383 103.875262) (xy 100.385573 103.868696)
+				(xy 100.374459 103.864722) (xy 100.372059 103.859651) (xy 100.367397 103.856531) (xy 100.365103 103.844953)
+				(xy 100.360053 103.834283) (xy 100.36 103.832114) (xy 100.36 103.767884) (xy 100.372887 103.736771)
+				(xy 100.404 103.723884) (xy 100.421133 103.729084) (xy 100.42167 103.727789) (xy 100.425667 103.729444)
 				(xy 100.425671 103.729447) (xy 100.460268 103.736328) (xy 100.473683 103.741378) (xy 100.478222 103.743999)
 				(xy 100.558464 103.7655) (xy 100.558466 103.7655) (xy 100.641534 103.7655) (xy 100.641536 103.7655)
 				(xy 100.721778 103.743999) (xy 100.721784 103.743995) (xy 100.722139 103.743849) (xy 100.722903 103.743696)
@@ -13789,16 +13785,12 @@
 				(xy 100.724593 103.156639) (xy 100.724564 103.156748) (xy 100.722903 103.156303) (xy 100.722139 103.156151)
 				(xy 100.721778 103.156001) (xy 100.721774 103.156) (xy 100.641536 103.1345) (xy 100.558464 103.1345)
 				(xy 100.515464 103.146021) (xy 100.478224 103.156) (xy 100.478213 103.156005) (xy 100.473677 103.158624)
-				(xy 100.460265 103.163671) (xy 100.425674 103.170551) (xy 100.425672 103.170552) (xy 100.362658 103.212656)
-				(xy 100.362656 103.212658) (xy 100.320552 103.275672) (xy 100.320551 103.275674) (xy 100.313671 103.310265)
-				(xy 100.312635 103.314413) (xy 100.311163 103.319279) (xy 100.306001 103.328222) (xy 100.286815 103.399823)
-				(xy 100.286618 103.400476) (xy 100.276351 103.41301) (xy 100.2665 103.425849) (xy 100.265755 103.425946)
-				(xy 100.265279 103.426529) (xy 100.249155 103.428132) (xy 100.233112 103.430245) (xy 100.232515 103.429787)
-				(xy 100.231768 103.429862) (xy 100.219233 103.419595) (xy 100.206395 103.409744) (xy 100.206167 103.408893)
-				(xy 100.205715 103.408523) (xy 100.205506 103.406429) (xy 100.2005 103.387744) (xy 100.2005 101.556432)
-				(xy 100.213387 101.525319) (xy 100.2445 101.512432) (xy 100.260841 101.517057) (xy 100.261364 101.515797)
-				(xy 100.264562 101.517121) (xy 100.264563 101.517122) (xy 100.303454 101.533231) (xy 100.34 101.5405)
-				(xy 100.340002 101.5405) (xy 100.699998 101.5405) (xy 100.7 101.5405) (xy 100.736546 101.533231)
+				(xy 100.460265 103.163671) (xy 100.425674 103.170551) (xy 100.421669 103.172211) (xy 100.420843 103.170217)
+				(xy 100.395383 103.175262) (xy 100.367397 103.156531) (xy 100.36 103.132114) (xy 100.36 102.900001)
+				(xy 100.36 102.9) (xy 100.359999 102.9) (xy 100.2445 102.9) (xy 100.213387 102.887113) (xy 100.2005 102.856)
+				(xy 100.2005 101.556432) (xy 100.213387 101.525319) (xy 100.2445 101.512432) (xy 100.260841 101.517057)
+				(xy 100.261364 101.515797) (xy 100.264562 101.517121) (xy 100.264563 101.517122) (xy 100.303454 101.533231)
+				(xy 100.34 101.5405) (xy 100.340002 101.5405) (xy 100.699998 101.5405) (xy 100.7 101.5405) (xy 100.736546 101.533231)
 				(xy 100.775437 101.517122) (xy 100.78879 101.510318) (xy 100.790205 101.508662) (xy 100.827121 101.465438)
 				(xy 100.82712 101.465438) (xy 100.827122 101.465437) (xy 100.843231 101.426546) (xy 100.8505 101.39)
 				(xy 100.8505 101.31) (xy 100.850315 101.304062) (xy 100.84989 101.29724) (xy 100.849889 101.297236)
@@ -13849,7 +13841,7 @@
 				(xy 109.004877 102.507481) (xy 109.006804 102.508279) (xy 109.006645 102.508662) (xy 109.031928 102.525555)
 				(xy 109.038497 102.558584) (xy 109.019788 102.586585) (xy 109.003927 102.593154) (xy 109.002804 102.593377)
 				(xy 109.002803 102.593377) (xy 108.952194 102.627192) (xy 108.952192 102.627194) (xy 108.918378 102.677801)
-				(xy 108.918378 102.677803) (xy 108.9095 102.722434) (xy 108.9095 102.877566) (xy 108.916602 102.91327)
+				(xy 108.918378 102.677803) (xy 108.9095 102.722434) (xy 108.9095 102.877566) (xy 108.913963 102.9)
 				(xy 108.918378 102.922198) (xy 108.94087 102.955861) (xy 108.952193 102.972807) (xy 108.991042 102.998764)
 				(xy 109.002803 103.006622) (xy 109.003927 103.006846) (xy 109.004877 103.007481) (xy 109.006804 103.008279)
 				(xy 109.006645 103.008662) (xy 109.031928 103.025555) (xy 109.038497 103.058584) (xy 109.019788 103.086585)
@@ -15066,6 +15058,37 @@
 				(xy 100.215871 99.866696) (xy 100.244987 99.809554) (xy 100.253073 99.798424) (xy 100.298424 99.753073)
 				(xy 100.309554 99.744987) (xy 100.366696 99.715871) (xy 100.379779 99.711621) (xy 100.432857 99.703215)
 				(xy 100.446579 99.701042) (xy 100.453461 99.7005) (xy 100.489882 99.7005) (xy 103.363437 99.7005)
+			)
+		)
+	)
+	(zone
+		(layer "B.Cu")
+		(uuid "f11a30e1-6afe-4903-b021-51b60ba03730")
+		(name "No GND sliver at board edge (C27, C26)")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 99.9 102.9) (xy 100.36 102.9) (xy 100.36 103.95) (xy 99.9 103.95)
 			)
 		)
 	)
