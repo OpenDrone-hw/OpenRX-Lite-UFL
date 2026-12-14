@@ -24,19 +24,25 @@ receiver sends channel data to the controller on TX and receives telemetry on RX
 |---|---|
 | Band | 2.4 GHz |
 | Radio | SX1281 |
-| Antennas | U.FL for ExpressLRS, onboard ceramic for Wi-Fi |
+| Antenna | U.FL (ELRS), ceramic (Wi-Fi) |
+| Telemetry power | Fixed in EU firmware |
 | Protocol | CRSF |
 | MCU | ESP32-C3 |
 | Input | 5 V pad |
-| Firmware | ExpressLRS ([local targets and power settings](AGENTS.md#firmware)) |
-| Flashing | UART, Betaflight passthrough or Wi-Fi |
+| Firmware | ExpressLRS |
+| Flashing | Betaflight passthrough or UART |
 | Dimensions | 10.0 x 11.5 mm |
 | PCB | 6-layer, 1.0 mm |
+
+The [EU target](https://github.com/OpenDrone-hw/OpenRX/blob/main/firmware/targets-incutec.json)
+sets the SX1281 to 5 dBm. The standard target uses 13 dBm. Both settings
+apply before the RF filter and U.FL connector.
 
 ## Design files
 
 - [rev2.3 KiCad source](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL/tree/rev2.3/hardware)
 - [rev2.1 schematic PDF and STEP model](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL/releases/tag/rev2.1)
+- [ExpressLRS targets and power settings](AGENTS.md#firmware)
 - [Pinout](AGENTS.md#connectors-and-io) and [parts](AGENTS.md#key-parts)
 
 ## In the line

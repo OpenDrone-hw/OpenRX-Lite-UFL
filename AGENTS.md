@@ -57,21 +57,22 @@ on-board Wi-Fi antenna in the product installation.
 
 ## Firmware
 
-The [local target entries](firmware/targets_entries.json) specify
-`Unified_ESP32C3_2400_RX` on `esp32-c3` with `min_version` 3.5.0.
-Check the [upstream device list](https://github.com/ExpressLRS/Targets/blob/master/targets.json)
-for Configurator support.
+ExpressLRS target `opendrone.rx_2400.lite_ufl` (firmware
+`Unified_ESP32C3_2400_RX`, platform `esp32-c3`, minimum version 4.1.0): the
+`Generic C3 2400` layout. Upload methods are UART, Wi-Fi and Betaflight
+passthrough. The definition lives in [OpenDrone-hw/OpenRX
+`firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware), the
+one source for all OpenRX boards; this repository keeps no copy.
 
-- [Standard layout](firmware/OpenRX%20Lite-UFL%202400.json) (`opendrone.rx_2400.lite_ufl`) sets the SX1281 to 13 dBm.
-- [EU layout](firmware/OpenRX%20Lite-UFL%202400%20EU.json) (`opendrone.rx_2400.lite_ufl_eu`) sets the SX1281 to 5 dBm.
+The standard layout lists a 13 dBm SX1281 setting. The
+[EU target](https://github.com/OpenDrone-hw/OpenRX/blob/main/firmware/targets-incutec.json)
+(`lite_ufl_eu`, Incutec releases only) uses 5 dBm with
+`Regulatory_Domain_EU_CE_2400`. Verify conducted power at J1 after the filter.
 
 The [ceramic-antenna Lite](https://github.com/OpenDrone-hw/OpenRX-Lite) uses
 `opendrone.rx_2400.lite`. Both standard layouts share the same pins. ExpressLRS
 [writes the product and Lua names](https://github.com/ExpressLRS/ExpressLRS/blob/4.1.0/src/python/UnifiedConfiguration.py#L38-L46)
 from the selected target into the image.
-
-Verify `Regulatory_Domain_EU_CE_2400` separately in the EU firmware build.
-Conducted power at J1 requires measurement after the RF filter.
 
 ## Repo
 
@@ -84,6 +85,7 @@ Conducted power at J1 requires measurement after the RF filter.
 | Local library | `hardware/lib.pretty/` and `hardware/lib.3dshapes/`, nickname `OpenRX-Shared` retained by the design; `shared/libs/OpenRX-Shared.3dshapes` is a compatibility link for embedded legacy model paths |
 | Shared library | `hardware/KiCad-Library/`, submodule of [OpenDrone-hw/KiCad-Library](https://github.com/OpenDrone-hw/KiCad-Library), nickname `OpenDrone`; exact component datasheets resolve through the project text variable `OPENDRONE_LIB` |
 | Design rules | `hardware/OpenRX-Lite-UFL.kicad_dru` |
+| Firmware target | [OpenDrone-hw/OpenRX `firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware) |
 
 ## Parts and datasheets
 
