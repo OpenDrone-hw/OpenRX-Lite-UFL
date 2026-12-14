@@ -8428,7 +8428,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${OPENDRONE_LIB}/datasheet/YXC-YSO510TP.pdf"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
