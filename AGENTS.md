@@ -57,16 +57,17 @@ on-board Wi-Fi antenna in the product installation.
 
 ## Firmware
 
-ExpressLRS target `Unified_ESP32C3_2400_RX`, platform `esp32-c3`, minimum
-version 3.5.0. Upload methods are UART, Wi-Fi and Betaflight passthrough. The
-authoritative GPIO and power values are in
-`firmware/OpenRX Lite-UFL 2400.json`.
+ExpressLRS target `opendrone.rx_2400.lite_ufl` (firmware
+`Unified_ESP32C3_2400_RX`, platform `esp32-c3`, minimum version 4.1.0): the
+`Generic C3 2400` layout. Upload methods are UART, Wi-Fi and Betaflight
+passthrough. The definition lives in [OpenDrone-hw/OpenRX
+`firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware), the
+one source for all OpenRX boards; this repository keeps no copy.
 
-EU build (target key `lite_ufl_eu`): `firmware/OpenRX Lite-UFL 2400 EU.json`,
-the same pins with one power level, SX1281 chip setting 5 dBm (no PA; at most
-5 dBm at the U.FL connector after the filter). Built with
-`Regulatory_Domain_EU_CE_2400`. The conducted level is to be confirmed by
-measurement.
+EU build (target key `lite_ufl_eu`, Incutec releases only): the same pins with
+one power level, SX1281 chip setting 5 dBm (no PA; at most 5 dBm at the U.FL
+connector after the filter). Built with `Regulatory_Domain_EU_CE_2400`. The
+conducted level is to be confirmed by measurement.
 
 ## Repo
 
@@ -79,7 +80,7 @@ measurement.
 | Local library | `hardware/lib.pretty/` and `hardware/lib.3dshapes/`, nickname `OpenRX-Shared` retained by the design; `shared/libs/OpenRX-Shared.3dshapes` is a compatibility link for embedded legacy model paths |
 | Shared library | `hardware/KiCad-Library/`, submodule of [OpenDrone-hw/KiCad-Library](https://github.com/OpenDrone-hw/KiCad-Library), nickname `OpenDrone`; exact component datasheets resolve through the project text variable `OPENDRONE_LIB` |
 | Design rules | `hardware/OpenRX-Lite-UFL.kicad_dru` |
-| Firmware target | `firmware/OpenRX Lite-UFL 2400.json`, `firmware/OpenRX Lite-UFL 2400 EU.json` and `firmware/targets_entries.json` |
+| Firmware target | [OpenDrone-hw/OpenRX `firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware) |
 
 ## Parts and datasheets
 
