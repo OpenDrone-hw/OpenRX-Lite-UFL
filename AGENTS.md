@@ -4,6 +4,8 @@ Open-source 2.4 GHz ExpressLRS receiver. An ESP32-C3 controls an SX1281 radio;
 the ELRS link terminates in a U.FL connector, while a separate ceramic antenna
 serves the ESP32-C3 Wi-Fi interface.
 
+Incutec team agents: read `~/Incutec/AGENTS.md` (or `$INCUTEC_WORKSPACE/AGENTS.md`) first.
+
 ## Architecture
 
 The ESP32-C3 (U1) runs ExpressLRS, communicates with the flight controller over
