@@ -4,8 +4,8 @@ Open-source 2.4 GHz ExpressLRS radio control receiver module with telemetry,
 for any radio-controlled build: cars, boats, robots and aircraft. OpenRX Lite-UFL
 combines an ESP32-C3 and SX1281 with a U.FL link-antenna connector in a
 10.0 x 11.5 mm board.
-It passes the received channels over serial (CRSF) on its RX and TX pads to a
-controller, for example a flight controller or a vehicle or robot controller.
+Over [CRSF](https://www.expresslrs.org/quick-start/receivers/wiring-up/), the
+receiver sends channel data to the controller on TX and receives telemetry on RX.
 
 <p>
 <img src="images/front.png" width="400" alt="OpenRX Lite-UFL front" />
@@ -13,7 +13,7 @@ controller, for example a flight controller or a vehicle or robot controller.
 </p>
 
 [![Status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRX-Lite-UFL.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project)
-[![Shop](https://img.shields.io/badge/shop-opendrone.be-ffb700)](https://opendrone.be/products/openrx)
+[![Shop](https://img.shields.io/badge/shop-opendrone.be-ffb700)](https://opendrone.be/products/openrx?Model=Lite-UFL)
 [![Discord](https://img.shields.io/badge/Discord-%23receivers-5865F2?logo=discord&logoColor=white)](https://discord.com/channels/1494019459822653512/1494758332903456969)
 [![Video](https://img.shields.io/badge/YouTube-How%20ExpressLRS%20Receivers%20Work-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=ssmQkRkXE84)
 [![OSHWA](https://img.shields.io/badge/OSHWA-BE000031-0099b0)](https://certification.oshwa.org/be000031.html)
@@ -24,17 +24,26 @@ controller, for example a flight controller or a vehicle or robot controller.
 |---|---|
 | Band | 2.4 GHz |
 | Radio | SX1281 |
-| Antenna | U.FL |
-| Telemetry power | 13 dBm (20 mW) |
+| Antenna | U.FL (ELRS), ceramic (Wi-Fi) |
+| Telemetry power | 13 dBm SX1281 setting (no PA), 5 dBm in EU firmware |
 | Protocol | CRSF |
 | MCU | ESP32-C3 |
 | Input | 5 V pad |
 | Firmware | ExpressLRS |
-| Flashing | Betaflight passthrough or Wi-Fi |
+| Flashing | Betaflight passthrough, Wi-Fi or UART |
 | Dimensions | 10.0 x 11.5 mm |
 | PCB | 6-layer, 1.0 mm |
 
-Technical write-up, part list and layout constraints: [AGENTS.md](AGENTS.md).
+The [EU target](https://github.com/OpenDrone-hw/OpenRX/blob/main/firmware/targets-incutec.json)
+sets the SX1281 to 5 dBm. The standard target uses 13 dBm. Both settings
+apply before the RF filter and U.FL connector.
+
+## Design files
+
+- [rev2.3 KiCad source](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL/tree/rev2.3/hardware)
+- [rev2.1 schematic PDF and STEP model](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL/releases/tag/rev2.1)
+- [ExpressLRS targets and power settings](AGENTS.md#firmware)
+- [Pinout](AGENTS.md#connectors-and-io) and [parts](AGENTS.md#key-parts)
 
 ## In the line
 

@@ -42,8 +42,8 @@ interface used for flashing and configuration.
 
 | Pad | Net | ESP32-C3 | Function |
 |---|---|---|---|
-| RX (TP1) | U0RXD | GPIO20 | CRSF serial input |
-| TX (TP2) | U0TXD | GPIO21 | CRSF telemetry output |
+| RX (TP1) | U0RXD | GPIO20 | CRSF telemetry from the controller |
+| TX (TP2) | U0TXD | GPIO21 | CRSF channel data to the controller |
 | 5V (TP3) | +5V | - | Supply input |
 | GND (TP4) | GND | - | Ground |
 | BOOT (TP5) | BOOT | GPIO9 | UART download mode when held low at power-up |
@@ -66,10 +66,15 @@ passthrough. The definition lives in [OpenDrone-hw/OpenRX
 `firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware), the
 one source for all OpenRX boards; this repository keeps no copy.
 
-EU build (target key `lite_ufl_eu`, Incutec releases only): the same pins with
-one power level, SX1281 chip setting 5 dBm (no PA; at most 5 dBm at the U.FL
-connector after the filter). Built with `Regulatory_Domain_EU_CE_2400`. The
-conducted level is to be confirmed by measurement.
+The standard layout lists a 13 dBm SX1281 setting. The
+[EU target](https://github.com/OpenDrone-hw/OpenRX/blob/main/firmware/targets-incutec.json)
+(`lite_ufl_eu`, Incutec releases only) uses 5 dBm with
+`Regulatory_Domain_EU_CE_2400`.
+
+The [Lite with an on-board ELRS antenna](https://github.com/OpenDrone-hw/OpenRX-Lite) uses
+`opendrone.rx_2400.lite`. Both standard layouts share the same pins. ExpressLRS
+[writes the product and Lua names](https://github.com/ExpressLRS/ExpressLRS/blob/4.1.0/src/python/UnifiedConfiguration.py#L38-L46)
+from the selected target into the image.
 
 ## Repo
 
@@ -116,7 +121,10 @@ The [Board rules](#board-rules) at the end of this file apply, a CI-checked copy
 
 | Rev | Date | Change |
 |---|---|---|
-| rev2 | 2026-08-14 | Fab set re-exported and verified; U.FL LCSC field corrected. |
+| rev2.3 | 2026-11-12 | Removed ground connections on U1 GPIO10 and OSC1 DNC. Assigned the castellated pad segments to their nets. |
+| rev2.2 | 2026-09-15 | Added LCSC fields for placed parts. The PCB title block reads `rev2`. |
+| rev2.1 | 2026-08-14 | Fab set re-exported and verified. Corrected the J1 LCSC field. Updated renders and schematic PDF. |
+| rev2 | 2026-08-12 | Updated routing. |
 | rev1 | 2026-03-23 | First released OpenRX Lite-UFL design. |
 
 ## By task
