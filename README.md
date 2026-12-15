@@ -25,12 +25,12 @@ receiver sends channel data to the controller on TX and receives telemetry on RX
 | Band | 2.4 GHz |
 | Radio | SX1281 |
 | Antenna | U.FL (ELRS), ceramic (Wi-Fi) |
-| Telemetry power | Fixed in EU firmware |
+| Telemetry power | 13 dBm SX1281 setting (no PA), 5 dBm in EU firmware |
 | Protocol | CRSF |
 | MCU | ESP32-C3 |
 | Input | 5 V pad |
 | Firmware | ExpressLRS |
-| Flashing | Betaflight passthrough or UART |
+| Flashing | Betaflight passthrough, Wi-Fi or UART |
 | Dimensions | 10.0 x 11.5 mm |
 | PCB | 6-layer, 1.0 mm |
 
