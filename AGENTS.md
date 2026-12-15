@@ -71,7 +71,7 @@ The standard layout lists a 13 dBm SX1281 setting. The
 (`lite_ufl_eu`, Incutec releases only) uses 5 dBm with
 `Regulatory_Domain_EU_CE_2400`.
 
-The [ceramic-antenna Lite](https://github.com/OpenDrone-hw/OpenRX-Lite) uses
+The [Lite with an on-board ELRS antenna](https://github.com/OpenDrone-hw/OpenRX-Lite) uses
 `opendrone.rx_2400.lite`. Both standard layouts share the same pins. ExpressLRS
 [writes the product and Lua names](https://github.com/ExpressLRS/ExpressLRS/blob/4.1.0/src/python/UnifiedConfiguration.py#L38-L46)
 from the selected target into the image.
