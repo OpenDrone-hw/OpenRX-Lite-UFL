@@ -4339,7 +4339,7 @@
 		)
 		(uuid "e3755828-b8b2-43be-a049-4773677e4e59")
 	)
-	(text_box "GND on pin 5 unconnected as per SX128x datasheet when using TCXO"
+	(text_box "U3 pin 5 (GND) connected to GND"
 		(exclude_from_sim no)
 		(at 88.9 123.19 0)
 		(size 16.51 14.1714)
@@ -4399,7 +4399,7 @@
 		)
 		(uuid "bc303a1d-66ee-4585-af03-81056c2d7084")
 	)
-	(text_box "50 Ohm matching pi filter as per ESP schematic checklist.\nExact components TBD\nUse RF grade components here"
+	(text_box "50 Ohm matching pi filter as per ESP schematic checklist.\nFitted: L2 2.5 nH, C21 and C22 1.2 pF\nUse RF grade components here"
 		(exclude_from_sim no)
 		(at 298.45 172.72 0)
 		(size 22.86 16.2161)
