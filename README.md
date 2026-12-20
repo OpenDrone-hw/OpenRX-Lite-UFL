@@ -3,7 +3,7 @@
 Open-source 2.4 GHz ExpressLRS radio control receiver module with telemetry,
 for any radio-controlled build: cars, boats, robots and aircraft. OpenRX Lite-UFL
 combines an ESP32-C3 and SX1281 with a U.FL link-antenna connector in a
-10.0 x 11.5 mm board.
+10.6 x 11.8 mm board.
 Over [CRSF](https://www.expresslrs.org/quick-start/receivers/wiring-up/), the
 receiver sends channel data to the controller on TX and receives telemetry on RX.
 
@@ -31,7 +31,7 @@ receiver sends channel data to the controller on TX and receives telemetry on RX
 | Input | 5 V pad |
 | Firmware | ExpressLRS |
 | Flashing | Betaflight passthrough or UART |
-| Dimensions | 10.0 x 11.5 mm |
+| Dimensions | 10.6 x 11.8 mm |
 | PCB | 6-layer, 1.0 mm |
 
 The [EU target](https://github.com/OpenDrone-hw/OpenRX/blob/main/firmware/targets-incutec.json)
@@ -40,8 +40,8 @@ apply before the RF filter and U.FL connector.
 
 ## Design files
 
-- [rev2.3 KiCad source](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL/tree/rev2.3/hardware)
-- [rev2.1 schematic PDF and STEP model](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL/releases/tag/rev2.1)
+- [rev2.4 KiCad source](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL/tree/rev2.4/hardware)
+- [rev2.4 schematic PDF and STEP model](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL/releases/tag/rev2.4)
 - [ExpressLRS targets and power settings](AGENTS.md#firmware)
 - [Pinout](AGENTS.md#connectors-and-io) and [parts](AGENTS.md#key-parts)
 
