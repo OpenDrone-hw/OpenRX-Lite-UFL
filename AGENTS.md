@@ -51,8 +51,9 @@ The RGB status LED is GPIO8 in GRB order.
 
 ## Layout rules
 
-Preserve the short 50-ohm SX1281-to-filter-to-U.FL path, its ground-via fence,
-and the Wi-Fi antenna keepout. Keep the external ELRS antenna away from the
+Preserve the short 50-ohm SX1281-to-filter-to-U.FL path and its ground-via
+fence. The Wi-Fi antenna AE1 has no copper keepout: the board is too small for
+one, and Wi-Fi only serves configuration. Keep the external ELRS antenna away from the
 on-board Wi-Fi antenna in the product installation.
 
 ## Firmware
