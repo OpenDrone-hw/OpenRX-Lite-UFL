@@ -4721,10 +4721,6 @@
 		(uuid "5e1f96d4-9bd6-4bec-80a9-ab1e39233d4e")
 	)
 	(no_connect
-		(at 107.95 121.92)
-		(uuid "78c6ad66-61fc-4de5-ba81-66874b93a38c")
-	)
-	(no_connect
 		(at 200.66 204.47)
 		(uuid "7eb40901-75da-43f7-a827-565c53adb532")
 	)
@@ -5725,6 +5721,16 @@
 			(type default)
 		)
 		(uuid "dce0dac7-aa6e-4b1d-8f51-8e1253534a55")
+	)
+	(wire
+		(pts
+			(xy 107.95 121.92) (xy 105.41 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0c8fb60-db0c-43ff-824c-fdabd2b44aeb")
 	)
 	(wire
 		(pts
@@ -12053,6 +12059,85 @@
 			(project "OpenRX-Lite-UFL"
 				(path "/8521861a-4fab-458b-8289-5e2efb91d906/d4225140-81df-42e7-abd7-e679e5ab5187"
 					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 105.41 121.92 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c22a69f2-7c56-4596-a2f5-d7e0c50a1509")
+		(property "Reference" "#PWR040"
+			(at 99.06 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 101.6 121.9199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.41 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 105.41 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "17f583bd-dd42-4539-9e54-160f54ecd3b8")
+		)
+		(instances
+			(project "OpenRX-Lite-UFL"
+				(path "/8521861a-4fab-458b-8289-5e2efb91d906/d4225140-81df-42e7-abd7-e679e5ab5187"
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
