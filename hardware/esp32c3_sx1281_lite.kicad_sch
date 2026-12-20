@@ -9265,7 +9265,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "TDK"
 			(at 102.362 85.09 90)
 			(hide yes)
 			(show_name no)
