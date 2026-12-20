@@ -122,6 +122,7 @@ The [Board rules](#board-rules) at the end of this file apply, a CI-checked copy
 
 | Rev | Date | Change |
 |---|---|---|
+| rev2.4 | 2026-12-20 | Tied U3 pin 5 (GND) to GND. Outline 10.6 x 11.8 mm: 0.3 mm added on the top, left and right edges, the castellated edge unchanged. Removed footprint silkscreen except the D1 pin-1 dot. |
 | rev2.3 | 2026-11-12 | Removed ground connections on U1 GPIO10 and OSC1 DNC. Assigned the castellated pad segments to their nets. |
 | rev2.2 | 2026-09-15 | Added LCSC fields for placed parts. The PCB title block reads `rev2`. |
 | rev2.1 | 2026-08-14 | Fab set re-exported. Corrected the J1 LCSC field. Updated renders and schematic PDF. |

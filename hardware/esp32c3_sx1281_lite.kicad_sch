@@ -1485,8 +1485,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "AE1"
-				(at -2.794 0 90)
+			(property "Reference" "AE"
+				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1496,7 +1496,7 @@
 				)
 			)
 			(property "Value" "2450AT18A100E"
-				(at -5.334 0 90)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1505,7 +1505,7 @@
 					)
 				)
 			)
-			(property "Footprint" "OpenRX-Shared:ANT-SMD_L3.2-W1.6"
+			(property "Footprint" "OpenDrone:ANT-SMD_L3.2-W1.6"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1516,7 +1516,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lcsc.com/product-detail/RF-Antenna_JOHANSON_2450AT18A100E_2450AT18A100E_C89334.html"
+			(property "Datasheet" "${OPENDRONE_LIB}/datasheet/2450AT18A100E.pdf"
 				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1538,19 +1538,8 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C89334"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "LCSC" "C89334"
-				(at 92.71 77.47 0)
+				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1609,12 +1598,10 @@
 						(type none)
 					)
 				)
-			)
-			(symbol "2450AT18A100E_1_1"
 				(pin unspecified line
 					(at 0 -5.08 90)
 					(length 2.54)
-					(name ""
+					(name "ANT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1632,7 +1619,7 @@
 				(pin unspecified line
 					(at 0 3.81 270)
 					(length 2.54)
-					(name ""
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1676,7 +1663,7 @@
 					)
 				)
 			)
-			(property "Footprint" "OpenRX-Shared:FILTER-SMD_4P-L1.0-W0.5-L"
+			(property "Footprint" "OpenDrone:FILTER-SMD_4P-L1.0-W0.5-L"
 				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1687,7 +1674,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C2651081.pdf"
+			(property "Datasheet" "${OPENDRONE_LIB}/datasheet/2450FM07D0034T.pdf"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1731,19 +1718,8 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C2651081"
+			(property "LCSC" "C2651081"
 				(at 0 -30.48 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part_1" "C2651081"
-				(at 0 -35.56 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1877,7 +1853,7 @@
 					)
 				)
 			)
-			(property "Footprint" "OpenRX-Shared:CRYSTAL-SMD_4P-L1.6-W1.2-BL"
+			(property "Footprint" "OpenDrone:CRYSTAL-SMD_4P-L1.6-W1.2-BL"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1888,7 +1864,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "${OPENDRONE_LIB}/datasheet/CJ17-400001010B20.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1910,7 +1886,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C2875272"
+			(property "LCSC" "C2875272"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2115,7 +2091,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "${OPENDRONE_LIB}/datasheet/TXC-OW-Series.pdf"
+			(property "Datasheet" "${OPENDRONE_LIB}/datasheet/YXC-YSO510TP.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2126,7 +2102,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "YXC YSO510TP TCXO, 52 MHz, clipped sine, 2.0 x 1.6 mm; pin 1 not connected"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2274,7 +2250,7 @@
 					)
 				)
 			)
-			(property "Footprint" "OpenRX-Shared:QFN-24_L4.0-W4.0-P0.50-TL-EP2.6"
+			(property "Footprint" "OpenDrone:QFN-24_L4.0-W4.0-P0.50-TL-EP2.6"
 				(at 0 -21.59 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2285,7 +2261,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "${OPENDRONE_LIB}/datasheet/SX1281IMLTRT.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2307,7 +2283,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C2151551"
+			(property "LCSC" "C2151551"
 				(at 0 -24.13 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2809,7 +2785,7 @@
 					)
 				)
 			)
-			(property "Footprint" "OpenRX-Shared:X2SON-4_L1.0-W1.0-P0.65-TL-EP"
+			(property "Footprint" "OpenDrone:X2SON-4_L1.0-W1.0-P0.65-TL-EP"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2820,7 +2796,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "${OPENDRONE_LIB}/datasheet/TLV75533PDQNR.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2842,7 +2818,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C2861882"
+			(property "LCSC" "C2861882"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2995,7 +2971,7 @@
 					)
 				)
 			)
-			(property "Footprint" "OpenRX-Shared:LED-SMD_4P-L1.0-W1.0-TL_XL-1010RGBC-WS2812B"
+			(property "Footprint" "OpenDrone:LED-SMD_4P-L1.0-W1.0-TL_XL-1010RGBC-WS2812B"
 				(at 0 -16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3006,7 +2982,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "${OPENDRONE_LIB}/datasheet/XL-1010RGBC-WS2812B.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3028,7 +3004,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C5349953"
+			(property "LCSC" "C5349953"
 				(at 0 -19.05 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4745,10 +4721,6 @@
 		(uuid "5e1f96d4-9bd6-4bec-80a9-ab1e39233d4e")
 	)
 	(no_connect
-		(at 107.95 121.92)
-		(uuid "78c6ad66-61fc-4de5-ba81-66874b93a38c")
-	)
-	(no_connect
 		(at 200.66 204.47)
 		(uuid "7eb40901-75da-43f7-a827-565c53adb532")
 	)
@@ -5749,6 +5721,16 @@
 			(type default)
 		)
 		(uuid "dce0dac7-aa6e-4b1d-8f51-8e1253534a55")
+	)
+	(wire
+		(pts
+			(xy 107.95 121.92) (xy 105.41 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0c8fb60-db0c-43ff-824c-fdabd2b44aeb")
 	)
 	(wire
 		(pts
@@ -12083,6 +12065,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 105.41 121.92 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c22a69f2-7c56-4596-a2f5-d7e0c50a1509")
+		(property "Reference" "#PWR040"
+			(at 99.06 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 101.6 121.9199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.41 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 105.41 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "17f583bd-dd42-4539-9e54-160f54ecd3b8")
+		)
+		(instances
+			(project "OpenRX-Lite-UFL"
+				(path "/8521861a-4fab-458b-8289-5e2efb91d906/d4225140-81df-42e7-abd7-e679e5ab5187"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 306.07 86.36 0)
 		(unit 1)
@@ -12664,7 +12725,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${OPENDRONE_LIB}/datasheet/TXC-OW-Series.pdf"
+		(property "Datasheet" "${OPENDRONE_LIB}/datasheet/YXC-YSO510TP.pdf"
 			(at 71.12 118.11 0)
 			(hide yes)
 			(show_name no)
