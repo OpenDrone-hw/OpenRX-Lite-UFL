@@ -25,7 +25,7 @@ receiver sends channel data to the controller on TX and receives telemetry on RX
 | Band | 2.4 GHz |
 | Radio | SX1281 |
 | Antenna | U.FL (ELRS), ceramic (Wi-Fi) |
-| Telemetry power | 13 dBm SX1281 setting (no PA), 5 dBm in EU firmware |
+| Telemetry power | 13 dBm SX1281 setting (no PA) |
 | Protocol | CRSF |
 | MCU | ESP32-C3 |
 | Input | 5 V pad |
@@ -34,9 +34,10 @@ receiver sends channel data to the controller on TX and receives telemetry on RX
 | Dimensions | 10.6 x 11.8 mm |
 | PCB | 6-layer, 1.0 mm |
 
+The receiver ships with the standard ExpressLRS defaults: 2.4 GHz ISM, 13 dBm.
 The [EU target](https://github.com/OpenDrone-hw/OpenRX/blob/main/firmware/targets-incutec.json)
-sets the SX1281 to 5 dBm. The standard target uses 13 dBm. Both settings
-apply before the RF filter and U.FL connector.
+is a test build for certification, not what ships. It sets the SX1281 to 5 dBm.
+Both settings apply before the RF filter and U.FL connector.
 
 ## Design files
 
