@@ -34,10 +34,10 @@ receiver sends channel data to the controller on TX and receives telemetry on RX
 | Dimensions | 10.6 x 11.8 mm |
 | PCB | 6-layer, 1.0 mm |
 
-The receiver ships with the standard ExpressLRS defaults: 2.4 GHz ISM, 13 dBm.
-The [EU target](https://github.com/OpenDrone-hw/OpenRX/blob/main/firmware/targets-incutec.json)
-is a test build for certification, not what ships. It sets the SX1281 to 5 dBm.
-Both settings apply before the RF filter and U.FL connector.
+One firmware target serves every region. Choose the region when you flash
+ExpressLRS: LBT (`Regulatory_Domain_EU_CE_2400`) in the EU, ISM
+(`Regulatory_Domain_ISM_2400`) in the US. The 13 dBm setting applies before the
+RF filter and U.FL connector.
 
 ## Design files
 
