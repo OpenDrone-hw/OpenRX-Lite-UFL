@@ -67,7 +67,7 @@ one source for all OpenRX boards; this repository keeps no copy.
 
 The standard layout lists a 13 dBm SX1281 setting. The
 [EU target](https://github.com/OpenDrone-hw/OpenRX/blob/main/firmware/targets-incutec.json)
-(`lite_ufl_eu`, Incutec releases only) uses 5 dBm with
+(`lite_ufl_eu`, certification test build, not shipped) uses 5 dBm with
 `Regulatory_Domain_EU_CE_2400`.
 
 The [Lite with an on-board ELRS antenna](https://github.com/OpenDrone-hw/OpenRX-Lite) uses
