@@ -39,6 +39,9 @@ ExpressLRS: LBT (`Regulatory_Domain_EU_CE_2400`) in the EU, ISM
 (`Regulatory_Domain_ISM_2400`) in the US. The 13 dBm setting applies before the
 RF filter and U.FL connector.
 
+Receiver and transmitter must run the same major version of ExpressLRS: 4.x does
+not connect to 3.x ([ExpressLRS](https://www.expresslrs.org/faq/)).
+
 ## Design files
 
 - [rev2.4 KiCad source](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL/tree/rev2.4/hardware)
