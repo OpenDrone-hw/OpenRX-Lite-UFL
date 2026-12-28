@@ -58,23 +58,10 @@ on-board Wi-Fi antenna in the product installation.
 
 ## Firmware
 
-ExpressLRS target `opendrone.rx_2400.lite_ufl` (firmware
-`Unified_ESP32C3_2400_RX`, platform `esp32-c3`, minimum version 4.1.0): the
-`Generic C3 2400` layout. Upload methods are UART, Wi-Fi and Betaflight
-passthrough. The definition lives in [OpenDrone-hw/OpenRX
-`firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware), the
-one source for all OpenRX boards; this repository keeps no copy.
-
-The standard layout lists a 13 dBm SX1281 setting. The region is a build option
-of the same target: `Regulatory_Domain_EU_CE_2400` in the EU,
-`Regulatory_Domain_ISM_2400` in the US. The ExpressLRS tools list the target once
-[ExpressLRS/Targets pull request 280](https://github.com/ExpressLRS/Targets/pull/280)
-is merged.
-
-The [Lite with an on-board ELRS antenna](https://github.com/OpenDrone-hw/OpenRX-Lite) uses
-`opendrone.rx_2400.lite`. Both standard layouts share the same pins. ExpressLRS
-[writes the product and Lua names](https://github.com/ExpressLRS/ExpressLRS/blob/4.1.0/src/python/UnifiedConfiguration.py#L38-L46)
-from the selected target into the image.
+ExpressLRS target `opendrone.rx_2400.lite_ufl`, defined in
+[OpenRX `firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware): the
+upstream layout `Generic C3 2400`, with pins and power. Regions:
+[README](README.md#specifications).
 
 ## Repo
 
@@ -83,11 +70,10 @@ from the selected target into the image.
 | Maintainer | @bastian2001 |
 | KiCad project | `hardware/OpenRX-Lite-UFL.kicad_pro` |
 | Root schematic | `hardware/OpenRX-Lite-UFL.kicad_sch`; radio/core sheet `hardware/esp32c3_sx1281_lite.kicad_sch` |
-| Board | `hardware/OpenRX-Lite-UFL.kicad_pcb`, 6 layers, 1.0 mm |
-| Local library | `hardware/lib.pretty/` and `hardware/lib.3dshapes/`, nickname `OpenRX-Shared` retained by the design; `shared/libs/OpenRX-Shared.3dshapes` is a compatibility link for embedded legacy model paths |
+| Board | `hardware/OpenRX-Lite-UFL.kicad_pcb` |
+| Local library | `hardware/lib.pretty/` and `hardware/lib.3dshapes/`, nickname `OpenRX-Shared`; `shared/libs/` keeps old model paths working |
 | Shared library | `hardware/KiCad-Library/`, submodule of [OpenDrone-hw/KiCad-Library](https://github.com/OpenDrone-hw/KiCad-Library), nickname `OpenDrone`; exact component datasheets resolve through the project text variable `OPENDRONE_LIB` |
 | Design rules | `hardware/OpenRX-Lite-UFL.kicad_dru` |
-| Board setup | 0.09 mm clearance and track, via 0.35 on 0.20 drill |
 | Firmware target | [OpenDrone-hw/OpenRX `firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware) |
 
 ## Environment
@@ -98,24 +84,10 @@ kicad-cli pcb drc --schematic-parity --refill-zones hardware/OpenRX-Lite-UFL.kic
 kicad-cli sch export netlist --format kicadsexpr -o /tmp/OpenRX-Lite-UFL.net hardware/OpenRX-Lite-UFL.kicad_sch
 ```
 
-This board has no board-specific scripts; any it gets go in a `tools` folder under `hardware`.
-
 ## Rules
 
 The [OpenDrone board rules](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#board-rules) apply. Only what differs for this board is listed here.
 
 ## Revisions
 
-| Rev | Date | Change |
-|---|---|---|
-| rev2.4 | 2026-12-20 | Tied U3 pin 5 (GND) to GND. Outline 10.6 x 11.8 mm: 0.3 mm added on the top, left and right edges, the castellated edge unchanged. Removed footprint silkscreen except the D1 pin-1 dot. |
-| rev2.3 | 2026-11-12 | Removed ground connections on U1 GPIO10 and OSC1 DNC. Assigned the castellated pad segments to their nets. |
-| rev2.2 | 2026-09-15 | Added LCSC fields for placed parts. The PCB title block reads `rev2`. |
-| rev2.1 | 2026-08-14 | Fab set re-exported. Corrected the J1 LCSC field. Updated renders and schematic PDF. |
-| rev2 | 2026-08-12 | Updated routing. |
-| rev1 | 2026-03-23 | First released OpenRX Lite-UFL design. |
-
-## By task
-
-- Render the board for the README: `$KPY <hardware-tooling>/hardware/kicad/render_board.py hardware/OpenRX-Lite-UFL.kicad_pcb --outdir images`, KiCad closed.
-- After a board change, list what is now stale (README renders, release, web board art and 3D, production pack): `python3 <hardware-tooling>/hardware/derived_check.py .`; outputs, their sources and the command that regenerates each are in `derived.json`.
+Per revision, with what changed: [releases](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL/releases).
