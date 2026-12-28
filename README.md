@@ -44,9 +44,9 @@ not connect to 3.x ([ExpressLRS](https://www.expresslrs.org/faq/)).
 
 ## Design files
 
-- [rev2.4 KiCad source](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL/tree/rev2.4/hardware)
-- [rev2.4 schematic PDF and STEP model](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL/releases/tag/rev2.4)
-- [ExpressLRS targets and power settings](AGENTS.md#firmware)
+- [KiCad source](hardware/)
+- [Latest release](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL/releases/latest), with schematic PDF and STEP model
+- [ExpressLRS target](AGENTS.md#firmware)
 - [Pinout](AGENTS.md#connectors-and-io) and [parts](AGENTS.md#key-parts)
 
 ## In the line
