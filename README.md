@@ -2,8 +2,8 @@
 
 Open-source 2.4 GHz ExpressLRS radio control receiver module with telemetry,
 for any radio-controlled build: cars, boats, robots and aircraft. OpenRX Lite-UFL
-combines an ESP32-C3 and SX1281 with a U.FL link-antenna connector in a
-10.6 x 11.8 mm board.
+combines an ESP32-C3 and SX1281 with a U.FL link-antenna connector.
+Size: 10.6 x 11.8 mm.
 Over [CRSF](https://www.expresslrs.org/quick-start/receivers/wiring-up/), the
 receiver sends channel data to the controller on TX and receives telemetry on RX.
 
@@ -41,6 +41,21 @@ RF filter and U.FL connector.
 
 Receiver and transmitter must run the same major version of ExpressLRS: 4.x does
 not connect to 3.x ([ExpressLRS](https://www.expresslrs.org/faq/)).
+
+## Firmware
+
+| | |
+|---|---|
+| Firmware | [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS) |
+| Ships with | [4.1.0](https://github.com/ExpressLRS/ExpressLRS/releases/tag/4.1.0) |
+| Newest tested | 4.1.0 |
+| Official release | None yet. [ExpressLRS does not list the receiver](https://github.com/ExpressLRS/Targets/pull/280) |
+| Our target file | [targets.json](https://github.com/OpenDrone-hw/OpenRX/blob/main/firmware/targets.json), target `opendrone.rx_2400.lite_ufl` |
+
+The receiver comes flashed, you don't have to update to fly. ExpressLRS
+Configurator can't update it, because ExpressLRS does not list it yet. If you
+build ExpressLRS yourself, add our target file to its list
+[like this](https://github.com/OpenDrone-hw/OpenRX/blob/main/AGENTS.md#expresslrs-targets).
 
 ## Design files
 

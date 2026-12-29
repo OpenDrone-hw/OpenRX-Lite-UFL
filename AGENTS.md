@@ -58,7 +58,8 @@ on-board Wi-Fi antenna in the product installation.
 
 ## Firmware
 
-ExpressLRS target `opendrone.rx_2400.lite_ufl`, defined in
+ExpressLRS. Version, target and how to update: [README](README.md#firmware), the
+one place. The target file is in
 [OpenRX `firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware): the
 upstream layout `Generic C3 2400`, with pins and power. Regions:
 [README](README.md#specifications).
