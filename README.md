@@ -2,8 +2,8 @@
 
 Open-source 2.4 GHz ExpressLRS radio control receiver module with telemetry,
 for any radio-controlled build: cars, boats, robots and aircraft. OpenRX Lite-UFL
-combines an ESP32-C3 and SX1281 with a U.FL link-antenna connector in a
-10.6 x 11.8 mm board.
+combines an ESP32-C3 and SX1281 with a U.FL link-antenna connector.
+Size: 10.6 x 11.8 mm.
 Over [CRSF](https://www.expresslrs.org/quick-start/receivers/wiring-up/), the
 receiver sends channel data to the controller on TX and receives telemetry on RX.
 
